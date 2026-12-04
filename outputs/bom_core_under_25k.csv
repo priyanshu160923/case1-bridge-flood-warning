@@ -1,0 +1,25 @@
+Category,Part Description,Qty,Unit Price (INR),Total (INR),Indian Seller,Product URL,Price Checked
+Bridge Sensor,"DFRobot A02YYUW IP67 Waterproof Ultrasonic Sensor (3-450cm, UART)",1,1994,1994,Robocraze,https://robocraze.com/products/dfrobot-a02yyuw-waterproof-ultrasonic-distance-sensor,2026-12-04
+Bridge MCU,ESP32 38-Pin WiFi + BLE NodeMCU Development Board,1,455,455,Robocraze,https://robocraze.com/products/esp32-development-board,2026-12-04
+Bridge 4G Modem,ADIY SIM A7670C 4G LTE GSM Breakout Board,1,1349,1349,Robocraze,https://robocraze.com/products/a7670c-gsm-4g-breakout-board-adiy,2026-12-04
+Bridge Antenna,4G SMA High-Gain External Antenna (2G/3G/4G),1,122,122,Robocraze,https://robocraze.com/products/4g-sma-antenna-with-2g-3g-4g-support,2026-12-04
+Solar Array,Loom Solar 10 Wp 12V PV Module (2x parallel = 20 Wp),2,999,1998,Loom Solar,https://www.loomsolar.com/products/loom-10-watt-12-v-solar-panel,2026-12-04
+Charge Controller,10A Smart Solar Charge Controller (12V/24V),1,332,332,Quartz Components,https://quartzcomponents.com/products/10a-smart-solar-charge-controller-with-timer-and-usb-mobile-charger-socket,2026-12-04
+Battery Pack,WATTNINE 12V 10Ah Lithium Battery Pack w/ BMS (120 Wh),1,2547,2547,Quartz Components,https://quartzcomponents.com/products/12v-10ah-rechargeable-lithium-battery-with-warranty-includes-bms-for-agricultural-industial-and-commercial-application,2026-12-04
+DC-DC Buck,SmartElex MP1584 3A Adjustable Buck Converter (12V->5V),2,105,210,Robocraze,https://robocraze.com/products/smartelex-mini-mp1584-3a-adjustable-step-down-dc-dc-buck-converter-module,2026-12-04
+Enclosures,IP65 Waterproof ABS Plastic Junction Box (240x120x75 mm),2,455,910,Quartz Components,https://quartzcomponents.com/products/ip65-waterproof-abs-plastic-junction-box-240x120x75-mm-with-mounting-holes,2026-12-04
+Cable Glands,"PG13.5 Waterproof Nylon Cable Gland (IP68, DIA-20mm)",8,9,72,Quartz Components,https://quartzcomponents.com/products/pvc-glane-pg-13-5-dia-20mm,2026-12-04
+Caution Signboard,MAX7219 8x8 LED Dot Matrix Module (4x cascaded = 32x8 board),4,135,540,Robocraze,https://robocraze.com/products/max7219-8x8-led-dot-matrix-display-module-for-arduino,2026-12-04
+Red Beacons,"WS2812 64-Bit High-Intensity LED Matrix (Red strobe head, both ends)",2,165,330,Robocraze,https://robocraze.com/products/ws2812-64-bit-rgb-led-matrix,2026-12-04
+Warning Sirens,DC 12V Wired 120dB Mini Horn Siren (both bridge ends),2,160,320,Quartz Components,https://quartzcomponents.com/products/dc-5v-to-12v-wired-120db-mini-horn-siren-home-security-sound-alarm-system-speaker-buzzer,2026-12-04
+Relay Drivers,4-Channel 5V Opto-Isolated Relay Board (both bridge ends),2,172,344,Robocraze,https://robocraze.com/products/4-channel-5v-relay-board,2026-12-04
+Barrier Motors,Johnson DC Geared Motor 12V 100 RPM Grade-A (both ends),2,539,1078,Robocraze,https://robocraze.com/products/johnson-dc-geared-motor-12v-100-rpm-grade-a,2026-12-04
+Limit Switches,ME-8108 Rotary Roller Lever Limit Switch (open/close stops),4,149,596,Robocraze,https://robocraze.com/products/me-8108-rotary-adjustable-roller-lever-arm-ac-limit-switch,2026-12-04
+Motor Mounts,L-Clamp Steel Mounting Bracket for Geared Motor,2,12,24,Robocraze,https://robocraze.com/products/l-clamp-for-mounting-geared-motor,2026-12-04
+Upstream Sensor,Waterproof Ultrasonic Sensor (JSN-SR04T Probe Type),1,345,345,Robocraze,https://robocraze.com/products/waterproof-ultrasonic-sensor,2026-12-04
+Upstream MCU,ESP32 30-Pin Development Board (CP2102),1,449,449,Robocraze,https://robocraze.com/products/nodemcu-32-wifi-bluetooth-esp32-development-board30-pin,2026-12-04
+Upstream 4G,SIMA7670C 4G LTE GSM Development Board V1.1,1,1389,1389,Robocraze,https://robocraze.com/products/sima7670c-4g-lte-gsm-development-board-lm39302-v1-1,2026-12-04
+Upstream PSU & Box,Hi-Link 3.3V/5V Mains Module + IP65 Enclosure (90x90x60mm),1,717,717,Robocraze / Quartz,https://quartzcomponents.com/products/plastic-enclosure-90x90x60-mm-for-adapters-led-drivers-general-purpose-housing,2026-12-04
+SIM & 1-Yr Data,"Airtel 365-Day Annual Plan (30GB/yr + SMS, Bridge + Upstream SIMs)",2,2249,4498,Airtel India,https://www.airtel.in/prepaid-recharge/,2026-12-04
+Cables & Sealant,RTV Solar Silicone (INR 439) + 12AWG Wire 2m (INR 382) + Terminal Blocks & Loom,1,1017,1017,Quartz / Robocraze,https://quartzcomponents.com/products/rtv-sl-1000-solar-silicone-sealant-ul-certified,2026-12-04
+Installation,"Local GI cantilever pier mount, PVC boom poles, conduit & grouting (est.)",1,2500,2500,Local Contractor (Assumed),N/A (Site fabrication),2026-12-04

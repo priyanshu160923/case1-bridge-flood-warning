@@ -1,0 +1,175 @@
+{
+  "thresholds_m": {
+    "min_m": 0.318,
+    "median_m": 0.788,
+    "warning_m": 2.322,
+    "danger_m": 3.248,
+    "hfl_m": 4.853,
+    "deck_bottom_m": 6.353
+  },
+  "upstream_transfer": {
+    "slope": 1.5883,
+    "intercept": -0.0238
+  },
+  "core_bom_total_inr": 24136,
+  "variant_b_bom_total_inr": 12639,
+  "power_budget": {
+    "base_wh_day": 7.82,
+    "design_wh_day": 8.6,
+    "storm_event_wh": 35.0,
+    "required_usable_wh_5days": 78.0,
+    "battery_nominal_wh": 120.0,
+    "battery_usable_wh": 102.0,
+    "cloudy_days_with_storm": 7.79,
+    "panel_wp": 20.0,
+    "gen_overcast_wh_day": 18.0,
+    "gen_clear_wh_day": 67.5,
+    "annual_running_cost_inr": 5998
+  },
+  "splits": {
+    "train": {
+      "period": "TRAIN (2023-01 to 2024-06)",
+      "years": 1.5,
+      "num_danger_crossings": 15,
+      "min_lead_min": 60.0,
+      "median_lead_min": 105.0,
+      "all_met_60min": true,
+      "false_alarms": {
+        "1": {
+          "total_episodes": 54,
+          "false_episodes": 1,
+          "false_per_year": 0.67
+        },
+        "2": {
+          "total_episodes": 35,
+          "false_episodes": 3,
+          "false_per_year": 2.0
+        },
+        "3": {
+          "total_episodes": 14,
+          "false_episodes": 3,
+          "false_per_year": 2.0
+        }
+      },
+      "fault_metrics": {
+        "spike_recall": 1.0,
+        "spike_false_flags": 0,
+        "stuck_detected": true,
+        "stuck_false_flags": 0,
+        "gap_detected": false
+      }
+    },
+    "test": {
+      "period": "TEST (2024-07 to 2025-12)",
+      "years": 1.5,
+      "num_danger_crossings": 5,
+      "min_lead_min": 60.0,
+      "median_lead_min": 75.0,
+      "all_met_60min": true,
+      "false_alarms": {
+        "1": {
+          "total_episodes": 35,
+          "false_episodes": 3,
+          "false_per_year": 2.0
+        },
+        "2": {
+          "total_episodes": 19,
+          "false_episodes": 1,
+          "false_per_year": 0.67
+        },
+        "3": {
+          "total_episodes": 5,
+          "false_episodes": 1,
+          "false_per_year": 0.67
+        }
+      },
+      "fault_metrics": {
+        "spike_recall": 1.0,
+        "spike_false_flags": 1,
+        "stuck_detected": false,
+        "stuck_false_flags": 0,
+        "gap_detected": true
+      }
+    },
+    "full": {
+      "period": "FULL RECORD (2023-2025)",
+      "years": 3.0,
+      "num_danger_crossings": 20,
+      "min_lead_min": 60.0,
+      "median_lead_min": 105.0,
+      "all_met_60min": true,
+      "false_alarms": {
+        "1": {
+          "total_episodes": 89,
+          "false_episodes": 4,
+          "false_per_year": 1.33
+        },
+        "2": {
+          "total_episodes": 54,
+          "false_episodes": 4,
+          "false_per_year": 1.33
+        },
+        "3": {
+          "total_episodes": 19,
+          "false_episodes": 4,
+          "false_per_year": 1.33
+        }
+      },
+      "fault_metrics": {
+        "spike_recall": 1.0,
+        "spike_false_flags": 1,
+        "stuck_detected": true,
+        "stuck_false_flags": 0,
+        "gap_detected": true
+      }
+    },
+    "static_baseline": {
+      "period": "STATIC BASELINE (2023-2025)",
+      "years": 3.0,
+      "num_danger_crossings": 20,
+      "min_lead_min": 0.0,
+      "median_lead_min": 0.0,
+      "all_met_60min": false,
+      "false_alarms": {
+        "1": {
+          "total_episodes": 78,
+          "false_episodes": 0,
+          "false_per_year": 0.0
+        },
+        "2": {
+          "total_episodes": 40,
+          "false_episodes": 0,
+          "false_per_year": 0.0
+        },
+        "3": {
+          "total_episodes": 15,
+          "false_episodes": 0,
+          "false_per_year": 0.0
+        }
+      },
+      "fault_metrics": {
+        "spike_recall": 1.0,
+        "spike_false_flags": 1,
+        "stuck_detected": true,
+        "stuck_false_flags": 0,
+        "gap_detected": true
+      }
+    }
+  },
+  "variant_c_pier_tilt": {
+    "scour_onset": "2024-10-18 00:00:00",
+    "first_l1_time": "2024-10-18 06:30:00",
+    "first_l2_time": "2024-10-18 11:15:00",
+    "first_l3_time": "2024-10-18 15:30:00",
+    "water_level_at_l3_m": 1.32,
+    "warning_threshold_m": 2.322,
+    "false_tilt_alerts_pre_scour": 0
+  },
+  "variant_d_offline": {
+    "blackout_window": "2024-12-31 12:00:00 to 2025-01-02 12:00:00",
+    "danger_crossing": "2024-12-31 19:15:00",
+    "autonomous_local_l3_time": "2024-12-31 18:15:00",
+    "autonomous_lead_time_min": 60.0,
+    "barrier_relays_energized": true
+  }
+}

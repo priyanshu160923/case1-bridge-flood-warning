@@ -1,0 +1,5 @@
+Component,Power_W,Hours_per_day,Energy_Wh_day
+ESP32-WROOM-32 (deep sleep + 96x 10s wakeups),0.0625,24.0,1.5
+DFRobot A02YYUW Ultrasonic (15-min burst / standby),0.1,5.0,0.5
+SIM A7670C 4G LTE (96x 20s TX bursts/day),2.5,0.6,1.5
+Solar Charge Controller + Buck Quiescent (15 mA @ 12V),0.18,24.0,4.32
